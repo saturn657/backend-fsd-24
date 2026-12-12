@@ -1,0 +1,7 @@
+const express = require("express");
+const mongoose=require("mongoose");
+const app=express();
+//read html file
+app.use(express.urlencoded({extended:true}));
+//connect to mongodb
+mongoose.connect("mongodb://127.00.1:27017/studentDB/student");
