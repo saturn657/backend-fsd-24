@@ -1,0 +1,8 @@
+{
+  "name": "experiment-02-fs-crud",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node fs-crud.js"
+  }
+}

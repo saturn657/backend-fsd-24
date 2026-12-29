@@ -1,0 +1,11 @@
+{
+  "name": "experiment-08-mongodb-crud",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node student-crud.js"
+  },
+  "dependencies": {
+    "mongoose": "^9.0.0"
+  }
+}

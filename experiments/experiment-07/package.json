@@ -1,0 +1,11 @@
+{
+  "name": "experiment-07-mongodb-setup",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node setup.js"
+  },
+  "dependencies": {
+    "mongoose": "^9.0.0"
+  }
+}
