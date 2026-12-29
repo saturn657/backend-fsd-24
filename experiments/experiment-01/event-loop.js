@@ -1,3 +1,4 @@
+console.log("Event loop execution order demo");
 console.log("Synchronous: start");
 setTimeout(() => console.log("setTimeout callback"), 0);
 setImmediate(() => console.log("setImmediate callback"));
