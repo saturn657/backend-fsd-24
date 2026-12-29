@@ -1,0 +1,1 @@
+Place PDF notes in this folder. The backend lists all PDF files through GET /api/notes.
