@@ -3,6 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "node events.js"
+    "part-1": "node custom-events.js",
+    "part-2": "node dom-events.js",
+    "part-3": "node event-loop.js"
   }
 }

@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "node student-crud.js"
+    "insert": "node parts/insert.js",
+    "find": "node parts/find.js",
+    "update": "node parts/update.js",
+    "delete": "node parts/delete.js"
   },
   "dependencies": {
     "mongoose": "^9.0.0"

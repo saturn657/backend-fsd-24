@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "node fs-crud.js"
+    "create": "node parts/create.js",
+    "read": "node parts/read.js",
+    "update": "node parts/update.js",
+    "delete": "node parts/delete.js"
   }
 }
